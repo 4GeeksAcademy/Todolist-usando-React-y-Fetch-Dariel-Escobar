@@ -21,7 +21,7 @@ const App = () => {
   const getTodos = async () => {
     try {
       const res = await fetch(
-        `https://playground.4geeks.com/todo/todos/${username}`
+        `https://playground.4geeks.com/todo/users/${username}`
       );
       const data = await res.json();
       setTodos(data.todos || []);
@@ -85,7 +85,7 @@ const App = () => {
   init();
 }, []);
   return (
-    <div style={{ textAlign: "center", marginTop: "50px" }}>
+    <div className="container"style={{ textAlign: "center", marginTop: "50px" }}>
       <h1>TODO LIST</h1>
       <input
         type="text"

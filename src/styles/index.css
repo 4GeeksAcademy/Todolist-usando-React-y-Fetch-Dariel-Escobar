@@ -1,3 +1,70 @@
+body {
+    background: #f5f5f5;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+    color: #e0e0e0;
+    font-size: 80px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.input-group {
+    width: 400px;
+    margin: 0 auto;
+}
+
+input {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-bottom: 1px solid #ddd;
+    font-size: 18px;
+    outline: none;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 auto;
+    width: 400px;
+    background: white;
+    box-shadow: 0px 2px 4px rgba(0,0,0,0.1);
+}
+
+li {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    font-size: 18px;
+    display: flex;
+    justify-content: space-between;
+}
+
+li:last-child {
+    border-bottom: none;
+}
+
+li span {
+    color: red;
+    cursor: pointer;
+    display: none;
+}
+
+/* 👇 Mostrar la X solo en hover */
+li:hover span {
+    display: inline;
+}
+
+span {
+    display: block;
+    text-align: center;
+    margin-top: 10px;
+    color: #999;
+    font-size: 14px;
+}
+
+
 /* 
 
     You can write your own styles here...
